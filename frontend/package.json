@@ -22,7 +22,7 @@
     "jsonwebtoken": "^9.0.3",
     "lucide-react": "^0.554.0",
     "mongodb": "^7.0.0",
-    "mongoose": "^9.0.1",
+    "mongoose": "^9.12.2",
     "nanoid": "^5.1.6",
     "next": "16.0.10",
     "next-auth": "^4.24.13",
